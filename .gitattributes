@@ -1,0 +1,4 @@
+# Keep the archived measurements and their SHA-256 checksums portable.
+n-route/evidence/** -text
+n-route/evidence/instances.zip binary
+n-route/BL-SH-001-preprint.pdf binary

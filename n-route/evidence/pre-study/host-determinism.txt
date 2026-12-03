@@ -1,0 +1,16 @@
+CPU     : Intel(R) Xeon(R) Platinum 8488C (8 logical CPUs, microcode 0x2b000670)
+System  : Linux-7.0.0-1018-aws-x86_64-with-glibc2.39, Python 3.12.3
+Packages: pyvrp 0.14.1, numpy 2.5.5, vrplib 2.2.0
+Test    : R102.vrp, 3000 iterations, seeds [1, 2, 3], 10 runs per seed, passes: normal, 1 at a time
+Legend  : . same cost   D different cost   C crash   T timeout
+
+normal  seed 1: ..........  crashes 0, different 0, timeouts 0; cost 14695
+normal  seed 2: ..........  crashes 0, different 0, timeouts 0; cost 14695
+normal  seed 3: ..........  crashes 0, different 0, timeouts 0; cost 14674
+
+normal : 30 runs, 0 crashed, 0 different cost, 0 timed out
+Run time: median 1.2 s per run
+
+CLEAN: all 30 runs matched and none crashed.
+A machine failing as often as the original (~5% of runs) would pass 30 runs this cleanly with probability 2.1e-01.
+Results saved to /home/ubuntu/out/pyvrp_repro.json

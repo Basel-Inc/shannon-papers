@@ -1,0 +1,12 @@
+{
+  "timestamp_utc": "2026-11-28T05:51:58Z",
+  "platform": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.39",
+  "rustc": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "git_commit": "unknown",
+  "neonroute_sha256": "be4551906b397b645c49342deb3c4cba1f6628b7a8691a6d2d4699b66ebf9956",
+  "hgs_commit": "77a1a24e6b30baf3aab8931c020302c3975ca77e",
+  "hgs_sha256": "104c933c6f0d31c6dbc8d03a3c7253e43e9759feb78f88fa8907cab8a923f449",
+  "affinity_6t": "0,1,2,3,4,5",
+  "affinity_1t": "0"
+}

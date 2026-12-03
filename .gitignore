@@ -1,0 +1,22 @@
+# Lean
+.lake/
+*.olean
+*.ilean
+
+# LaTeX
+tex/
+*.aux
+*.log
+*.out
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+
+# OS
+.DS_Store
+Thumbs.db
+
+# BL-SH-001 publishes the preprint and its supporting evidence.
+/n-route/*
+!/n-route/BL-SH-001-preprint.pdf
+!/n-route/evidence/

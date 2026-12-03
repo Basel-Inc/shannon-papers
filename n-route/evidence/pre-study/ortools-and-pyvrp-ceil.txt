@@ -1,0 +1,147 @@
+rows 2784; our verdict disagrees with the harness on 0
+
+solver                                     suite          ms   ok fail    gap%    veh <=BKS match   p99ms over
+Google OR-Tools 9.15 (1T, GLS, ceil)       solomon_100    10   56    0  +43.49   9.05     9     0    11.8   55
+Google OR-Tools 9.15 (1T, GLS, ceil)       solomon_100   100   56    0   +6.25   8.61    17     6   120.8   54
+Google OR-Tools 9.15 (1T, GLS, ceil)       solomon_100  1000   56    0   +2.68   8.55    17     8  1018.0   29
+Google OR-Tools 9.15 (1T, GLS, ceil)       gh_200         10    0   12  {'no solution': 12}
+Google OR-Tools 9.15 (1T, GLS, ceil)       gh_200        100   12    0  +33.38  14.00     2     0   107.2   12
+Google OR-Tools 9.15 (1T, GLS, ceil)       gh_200       1000   12    0   +4.84  13.58     2     0  1146.9   12
+Google OR-Tools 9.15 (1T, GLS, ceil)       gh_400         10    0   12  {'no solution': 12}
+Google OR-Tools 9.15 (1T, GLS, ceil)       gh_400        100    0   12  {'no solution': 12}
+Google OR-Tools 9.15 (1T, GLS, ceil)       gh_400       1000   12    0  +43.51  27.00     1     0  1040.3   12
+Google OR-Tools 9.15 (1T, GLS, ceil)       gh_600         10    0   12  {'no solution': 12}
+Google OR-Tools 9.15 (1T, GLS, ceil)       gh_600        100    0   12  {'no solution': 12}
+Google OR-Tools 9.15 (1T, GLS, ceil)       gh_600       1000   12    0  +50.69  38.92     1     0  1071.1   12
+Google OR-Tools 9.15 (1T, GLS, ceil)       gh_800         10    0   12  {'no solution': 12}
+Google OR-Tools 9.15 (1T, GLS, ceil)       gh_800        100    0   12  {'no solution': 12}
+Google OR-Tools 9.15 (1T, GLS, ceil)       gh_800       1000   11    1  +60.43  49.45     0     0  1289.2   11  {'no solution': 1}
+Google OR-Tools 9.15 (1T, GLS, ceil)       gh_1000        10    0   12  {'no solution': 12}
+Google OR-Tools 9.15 (1T, GLS, ceil)       gh_1000       100    0   12  {'no solution': 12}
+Google OR-Tools 9.15 (1T, GLS, ceil)       gh_1000      1000    0   12  {'no solution': 12}
+NeonRoute Auto                             solomon_100    10   56    0   -0.40   8.32    17    15     7.9    0
+NeonRoute Auto                             solomon_100   100   56    0   -3.44   8.21    19    18    94.8    0
+NeonRoute Auto                             solomon_100  1000   56    0   -3.69   8.34    19    19   952.5    0
+NeonRoute Auto                             gh_200         10   12    0   +3.43  13.08     4     1     7.8    0
+NeonRoute Auto                             gh_200        100   12    0   -3.03  13.42     6     3    94.9    0
+NeonRoute Auto                             gh_200       1000   12    0   -3.71  14.00     3     2   951.8    0
+NeonRoute Auto                             gh_400         10   12    0   +7.47  25.92     3     1     7.8    0
+NeonRoute Auto                             gh_400        100   12    0   +0.52  25.25     6     2    93.9    0
+NeonRoute Auto                             gh_400       1000   12    0   -1.41  25.58     6     4   953.8    0
+NeonRoute Auto                             gh_600         10   12    0  +15.73  38.58     1     0     7.8    0
+NeonRoute Auto                             gh_600        100   12    0   +2.22  37.42     2     2    96.5    0
+NeonRoute Auto                             gh_600       1000   12    0   -0.63  36.92     6     3   951.7    0
+NeonRoute Auto                             gh_800         10   12    0  +22.42  51.67     1     0     7.8    0
+NeonRoute Auto                             gh_800        100   12    0   +3.53  49.25     3     1    92.9    0
+NeonRoute Auto                             gh_800       1000   12    0   +0.34  49.08     6     2   959.7    0
+NeonRoute Auto                             gh_1000        10   12    0  +35.52  67.42     1     0     7.9    0
+NeonRoute Auto                             gh_1000       100   12    0   +5.16  61.58     3     2    93.0    0
+NeonRoute Auto                             gh_1000      1000   12    0   +1.32  60.50     6     3   955.2    0
+NeonRoute Distance (6T)                    solomon_100    10   56    0   +0.77   8.23    19    15     7.8    0
+NeonRoute Distance (6T)                    solomon_100   100   56    0   -3.47   8.25    19    18    94.0    0
+NeonRoute Distance (6T)                    solomon_100  1000   56    0   -3.72   8.38    19    19   951.8    0
+NeonRoute Distance (6T)                    gh_200         10   12    0   +3.73  13.00     5     1     7.8    0
+NeonRoute Distance (6T)                    gh_200        100   12    0   -2.80  13.33     6     3    94.6    0
+NeonRoute Distance (6T)                    gh_200       1000   12    0   -3.67  13.92     3     2   953.3    0
+NeonRoute Distance (6T)                    gh_400         10   12    0   +7.61  26.08     4     2     7.7    0
+NeonRoute Distance (6T)                    gh_400        100   12    0   +0.46  25.25     6     2    95.0    0
+NeonRoute Distance (6T)                    gh_400       1000   12    0   -1.49  25.42     6     4   953.4    0
+NeonRoute Distance (6T)                    gh_600         10   12    0  +16.52  38.67     2     0     7.7    0
+NeonRoute Distance (6T)                    gh_600        100   12    0   +2.12  37.50     2     2    95.1    0
+NeonRoute Distance (6T)                    gh_600       1000   12    0   -0.47  37.33     5     4   953.0    0
+NeonRoute Distance (6T)                    gh_800         10   12    0  +23.06  52.33     2     0     7.8    0
+NeonRoute Distance (6T)                    gh_800        100   12    0   +3.69  49.33     3     1    93.1    0
+NeonRoute Distance (6T)                    gh_800       1000   12    0   +0.30  49.25     6     2   951.1    0
+NeonRoute Distance (6T)                    gh_1000        10   12    0  +36.28  67.58     1     0     7.9    0
+NeonRoute Distance (6T)                    gh_1000       100   12    0   +5.05  61.17     4     2    92.9    0
+NeonRoute Distance (6T)                    gh_1000      1000   12    0   +1.16  60.58     7     3   952.9    0
+NeonRoute Fast-1T (1T)                     solomon_100    10   56    0   -0.38   8.32    17    15     7.8    0
+NeonRoute Fast-1T (1T)                     solomon_100   100   56    0   -2.72   8.18    19    17    92.1    0
+NeonRoute Fast-1T (1T)                     solomon_100  1000   56    0   -3.45   8.25    19    17   955.1    0
+NeonRoute Fast-1T (1T)                     gh_200         10   12    0   +3.44  13.08     4     1     7.9    0
+NeonRoute Fast-1T (1T)                     gh_200        100   12    0   -2.13  13.25     5     3    92.1    0
+NeonRoute Fast-1T (1T)                     gh_200       1000   12    0   -3.50  13.50     5     3   955.1    0
+NeonRoute Fast-1T (1T)                     gh_400         10   12    0   +7.55  25.92     3     1     7.8    0
+NeonRoute Fast-1T (1T)                     gh_400        100   12    0   +1.80  25.33     4     2    92.1    0
+NeonRoute Fast-1T (1T)                     gh_400       1000   12    0   -0.48  25.42     7     3   955.2    0
+NeonRoute Fast-1T (1T)                     gh_600         10   12    0  +16.12  38.17     2     1     7.8    0
+NeonRoute Fast-1T (1T)                     gh_600        100   12    0   +3.45  37.25     3     2    92.1    0
+NeonRoute Fast-1T (1T)                     gh_600       1000   12    0   +0.66  37.42     3     2   955.2    0
+NeonRoute Fast-1T (1T)                     gh_800         10   12    0  +22.69  51.42     2     0     7.8    0
+NeonRoute Fast-1T (1T)                     gh_800        100   12    0   +5.31  49.50     4     1    92.3    0
+NeonRoute Fast-1T (1T)                     gh_800       1000   12    0   +2.22  49.08     5     1   955.2    0
+NeonRoute Fast-1T (1T)                     gh_1000        10   12    0  +35.74  67.58     1     0     7.9    0
+NeonRoute Fast-1T (1T)                     gh_1000       100   12    0   +6.47  61.33     4     2    92.4    0
+NeonRoute Fast-1T (1T)                     gh_1000      1000   12    0   +2.48  60.83     3     2   955.3    0
+NeonRoute Min-Fleet (6T)                   solomon_100    10   56    0   +0.99   8.20    22    13     7.7    0
+NeonRoute Min-Fleet (6T)                   solomon_100   100   56    0   +1.38   7.30    52    23    96.7    0
+NeonRoute Min-Fleet (6T)                   solomon_100  1000   56    0   +0.25   7.27    54    34   947.2    0
+NeonRoute Min-Fleet (6T)                   gh_200         10   12    0   +2.28  13.42     4     1     7.8    0
+NeonRoute Min-Fleet (6T)                   gh_200        100   12    0   +0.67  12.08    11     3    97.3    0
+NeonRoute Min-Fleet (6T)                   gh_200       1000   12    0   +0.73  12.00    12     5   946.5    0
+NeonRoute Min-Fleet (6T)                   gh_400         10   12    0   +8.48  26.08     3     1     7.6    0
+NeonRoute Min-Fleet (6T)                   gh_400        100   12    0   +3.66  24.08    10     2    95.7    0
+NeonRoute Min-Fleet (6T)                   gh_400       1000   12    0   +1.74  23.92    12     4   946.3    0
+NeonRoute Min-Fleet (6T)                   gh_600         10   12    0  +18.37  38.58     1     0     7.7    0
+NeonRoute Min-Fleet (6T)                   gh_600        100   12    0   +5.49  35.67    11     2    91.2    0
+NeonRoute Min-Fleet (6T)                   gh_600       1000   12    0   +2.96  35.58    11     4   948.0    0
+NeonRoute Min-Fleet (6T)                   gh_800         10   12    0  +24.87  52.92     1     0     7.7    0
+NeonRoute Min-Fleet (6T)                   gh_800        100   12    0   +6.91  47.92     7     0    92.7    0
+NeonRoute Min-Fleet (6T)                   gh_800       1000   12    0   +4.21  47.42    11     3   947.0    0
+NeonRoute Min-Fleet (6T)                   gh_1000        10   12    0  +37.90  67.50     1     0     7.7    0
+NeonRoute Min-Fleet (6T)                   gh_1000       100   12    0   +7.13  60.17     6     2    91.2    0
+NeonRoute Min-Fleet (6T)                   gh_1000      1000   12    0   +3.63  59.08    11     3   946.2    0
+PyVRP 0.14.1 (1T, Dist, ceil)              solomon_100    10   56    0   +0.47   9.55    15    11    16.3   56
+PyVRP 0.14.1 (1T, Dist, ceil)              solomon_100   100   56    0   -1.92   8.95    17    15   106.7   56
+PyVRP 0.14.1 (1T, Dist, ceil)              solomon_100  1000   56    0   -3.23   8.77    17    17  1006.4   56
+PyVRP 0.14.1 (1T, Dist, ceil)              gh_200         10   12    0   +4.72  16.83     1     0    24.6   12
+PyVRP 0.14.1 (1T, Dist, ceil)              gh_200        100   12    0   -0.21  14.92     1     1   114.3   12
+PyVRP 0.14.1 (1T, Dist, ceil)              gh_200       1000   12    0   -2.50  14.50     3     3  1015.4   12
+PyVRP 0.14.1 (1T, Dist, ceil)              gh_400         10   12    0  +15.64  34.50     0     0    47.1   12
+PyVRP 0.14.1 (1T, Dist, ceil)              gh_400        100   12    0   +4.50  28.83     1     1   135.4   12
+PyVRP 0.14.1 (1T, Dist, ceil)              gh_400       1000   12    0   +1.17  27.00     2     2  1037.4   12
+PyVRP 0.14.1 (1T, Dist, ceil)              gh_600         10   12    0  +20.06  51.33     0     0    85.7   12
+PyVRP 0.14.1 (1T, Dist, ceil)              gh_600        100   12    0  +11.55  46.25     0     0   172.5   12
+PyVRP 0.14.1 (1T, Dist, ceil)              gh_600       1000   12    0   +3.23  40.17     1     0  1072.7   12
+PyVRP 0.14.1 (1T, Dist, ceil)              gh_800         10   12    0  +22.65  66.83     0     0   123.6   12
+PyVRP 0.14.1 (1T, Dist, ceil)              gh_800        100   12    0  +15.42  62.42     0     0   217.9   12
+PyVRP 0.14.1 (1T, Dist, ceil)              gh_800       1000   12    0   +5.66  54.42     1     0  1127.6   12
+PyVRP 0.14.1 (1T, Dist, ceil)              gh_1000        10   12    0  +23.01  80.00     0     0   178.6   12
+PyVRP 0.14.1 (1T, Dist, ceil)              gh_1000       100   12    0  +18.46  76.00     0     0   260.3   12
+PyVRP 0.14.1 (1T, Dist, ceil)              gh_1000      1000   12    0   +7.59  67.42     1     1  1164.4   12
+PyVRP 0.14.1 (1T, MinFleet-FC, ceil)       solomon_100    10   56    0   +1.70   8.91    14    10    17.3   56
+PyVRP 0.14.1 (1T, MinFleet-FC, ceil)       solomon_100   100   56    0   +0.15   8.12    20    15   107.1   56
+PyVRP 0.14.1 (1T, MinFleet-FC, ceil)       solomon_100  1000   56    0   -1.45   7.84    26    16  1007.0   56
+PyVRP 0.14.1 (1T, MinFleet-FC, ceil)       gh_200         10   12    0   +4.09  16.50     1     0    24.1   12
+PyVRP 0.14.1 (1T, MinFleet-FC, ceil)       gh_200        100   12    0   +0.20  13.92     3     1   114.2   12
+PyVRP 0.14.1 (1T, MinFleet-FC, ceil)       gh_200       1000   12    0   +0.01  12.83     6     3  1014.0   12
+PyVRP 0.14.1 (1T, MinFleet-FC, ceil)       gh_400         10   12    0  +14.19  33.67     0     0    48.3   12
+PyVRP 0.14.1 (1T, MinFleet-FC, ceil)       gh_400        100   12    0   +5.31  29.08     0     0   135.4   12
+PyVRP 0.14.1 (1T, MinFleet-FC, ceil)       gh_400       1000   12    0   +2.04  26.08     2     2  1036.7   12
+PyVRP 0.14.1 (1T, MinFleet-FC, ceil)       gh_600         10   12    0  +19.90  51.25     0     0    88.6   12
+PyVRP 0.14.1 (1T, MinFleet-FC, ceil)       gh_600        100   12    0  +10.72  45.67     0     0   171.8   12
+PyVRP 0.14.1 (1T, MinFleet-FC, ceil)       gh_600       1000   12    0   +3.85  39.33     1     0  1069.0   12
+PyVRP 0.14.1 (1T, MinFleet-FC, ceil)       gh_800         10   12    0  +22.25  66.75     0     0   122.2   12
+PyVRP 0.14.1 (1T, MinFleet-FC, ceil)       gh_800        100   12    0  +15.36  62.00     0     0   210.1   12
+PyVRP 0.14.1 (1T, MinFleet-FC, ceil)       gh_800       1000   12    0   +5.08  52.58     2     0  1117.2   12
+PyVRP 0.14.1 (1T, MinFleet-FC, ceil)       gh_1000        10   12    0  +25.38  81.17     0     0   176.0   12
+PyVRP 0.14.1 (1T, MinFleet-FC, ceil)       gh_1000       100   12    0  +19.88  76.92     0     0   261.4   12
+PyVRP 0.14.1 (1T, MinFleet-FC, ceil)       gh_1000      1000   12    0   +7.25  66.17     2     0  1174.6   12
+PyVRP 0.14.1 (1T, minimise_fleet, ceil)    solomon_100    10    0   56  {'no solution': 56}
+PyVRP 0.14.1 (1T, minimise_fleet, ceil)    solomon_100   100    0   56  {'no solution': 56}
+PyVRP 0.14.1 (1T, minimise_fleet, ceil)    solomon_100  1000    0   56  {'no solution': 56}
+PyVRP 0.14.1 (1T, minimise_fleet, ceil)    gh_200         10    0   12  {'no solution': 12}
+PyVRP 0.14.1 (1T, minimise_fleet, ceil)    gh_200        100    0   12  {'no solution': 12}
+PyVRP 0.14.1 (1T, minimise_fleet, ceil)    gh_200       1000    0   12  {'no solution': 12}
+PyVRP 0.14.1 (1T, minimise_fleet, ceil)    gh_400         10    0   12  {'no solution': 12}
+PyVRP 0.14.1 (1T, minimise_fleet, ceil)    gh_400        100    0   12  {'no solution': 12}
+PyVRP 0.14.1 (1T, minimise_fleet, ceil)    gh_400       1000    0   12  {'no solution': 12}
+PyVRP 0.14.1 (1T, minimise_fleet, ceil)    gh_600         10    0   12  {'no solution': 12}
+PyVRP 0.14.1 (1T, minimise_fleet, ceil)    gh_600        100    0   12  {'no solution': 12}
+PyVRP 0.14.1 (1T, minimise_fleet, ceil)    gh_600       1000    0   12  {'no solution': 12}
+PyVRP 0.14.1 (1T, minimise_fleet, ceil)    gh_800         10    0   12  {'no solution': 12}
+PyVRP 0.14.1 (1T, minimise_fleet, ceil)    gh_800        100    0   12  {'no solution': 12}
+PyVRP 0.14.1 (1T, minimise_fleet, ceil)    gh_800       1000    0   12  {'no solution': 12}
+PyVRP 0.14.1 (1T, minimise_fleet, ceil)    gh_1000        10    0   12  {'no solution': 12}
+PyVRP 0.14.1 (1T, minimise_fleet, ceil)    gh_1000       100    0   12  {'no solution': 12}
+PyVRP 0.14.1 (1T, minimise_fleet, ceil)    gh_1000      1000    0   12  {'no solution': 12}

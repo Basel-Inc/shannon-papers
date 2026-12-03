@@ -1,0 +1,9 @@
+{
+  "run_id": "2026-11-26T02-27-37-942Z-82163909",
+  "task": "vrptw",
+  "status": "completed",
+  "arena_runs": 47,
+  "artifacts_verified": 47,
+  "journal_events": 1696,
+  "journal_final_sha256": "485ac7bba47006b54cf44c5d2702c3770fce5e8e7a1d405bd4e77d8a7f15d97f"
+}

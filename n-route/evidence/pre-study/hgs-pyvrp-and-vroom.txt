@@ -1,0 +1,111 @@
+rows 2088; our verdict disagrees with the harness on 0
+
+solver                                     suite          ms   ok fail    gap%    veh <=BKS match   p99ms over
+HGS-VRPTW (DIMACS 2021, 1T)                solomon_100    10   38   18   +1.92   7.05    17    14    13.9   38  {'no solution': 18}
+HGS-VRPTW (DIMACS 2021, 1T)                solomon_100   100   52    4   -0.69   8.06    16    14   105.1   52  {'no solution': 4}
+HGS-VRPTW (DIMACS 2021, 1T)                solomon_100  1000   56    0   -3.66   8.54    19    18  1003.5   56
+HGS-VRPTW (DIMACS 2021, 1T)                gh_200         10    7    5   +3.72  12.14     3     1    14.5    7  {'no solution': 5}
+HGS-VRPTW (DIMACS 2021, 1T)                gh_200        100    8    4   +1.21  13.00     3     3   108.7    8  {'no solution': 4}
+HGS-VRPTW (DIMACS 2021, 1T)                gh_200       1000   10    2   -0.00  13.50     2     2  1004.8   10  {'no solution': 2}
+HGS-VRPTW (DIMACS 2021, 1T)                gh_400         10    0   12  {'no solution': 12}
+HGS-VRPTW (DIMACS 2021, 1T)                gh_400        100    7    5   +9.04  23.57     3     0   115.3    7  {'no solution': 5}
+HGS-VRPTW (DIMACS 2021, 1T)                gh_400       1000   11    1   +4.48  25.82     2     2  1012.4   11  {'no solution': 1}
+HGS-VRPTW (DIMACS 2021, 1T)                gh_600         10    0   12  {'no solution': 12}
+HGS-VRPTW (DIMACS 2021, 1T)                gh_600        100    5    7   +9.30  42.40     2     1   139.3    5  {'no solution': 7}
+HGS-VRPTW (DIMACS 2021, 1T)                gh_600       1000    9    3   +8.49  37.11     2     1  1051.4    9  {'no solution': 3}
+HGS-VRPTW (DIMACS 2021, 1T)                gh_800         10    0   12  {'no solution': 12}
+HGS-VRPTW (DIMACS 2021, 1T)                gh_800        100    2   10   +5.00  53.00     1     0   123.5    2  {'no solution': 10}
+HGS-VRPTW (DIMACS 2021, 1T)                gh_800       1000    7    5   +9.08  46.29     1     0  1014.9    7  {'no solution': 5}
+HGS-VRPTW (DIMACS 2021, 1T)                gh_1000        10    0   12  {'no solution': 12}
+HGS-VRPTW (DIMACS 2021, 1T)                gh_1000       100    0   12  {'no solution': 12}
+HGS-VRPTW (DIMACS 2021, 1T)                gh_1000      1000    7    5  +12.76  57.57     1     0  1250.2    7  {'no solution': 5}
+NeonRoute Distance (6T)                    solomon_100    10   56    0   +0.77   8.23    19    15     7.8    0
+NeonRoute Distance (6T)                    solomon_100   100   56    0   -3.42   8.25    19    18    94.7    0
+NeonRoute Distance (6T)                    solomon_100  1000   56    0   -3.69   8.39    19    19   953.5    0
+NeonRoute Distance (6T)                    gh_200         10   12    0   +3.90  13.00     5     1     7.8    0
+NeonRoute Distance (6T)                    gh_200        100   12    0   -2.91  13.50     6     3    93.8    0
+NeonRoute Distance (6T)                    gh_200       1000   12    0   -3.68  13.83     4     2   951.6    0
+NeonRoute Distance (6T)                    gh_400         10   12    0   +8.35  26.08     4     2     7.7    0
+NeonRoute Distance (6T)                    gh_400        100   12    0   +0.69  25.33     6     3    93.9    0
+NeonRoute Distance (6T)                    gh_400       1000   12    0   -1.25  25.33     7     4   952.9    0
+NeonRoute Distance (6T)                    gh_600         10   12    0  +17.42  38.42     1     0     7.7    0
+NeonRoute Distance (6T)                    gh_600        100   12    0   +2.17  37.08     3     2    93.0    0
+NeonRoute Distance (6T)                    gh_600       1000   12    0   -0.41  37.25     4     4   956.4    0
+NeonRoute Distance (6T)                    gh_800         10   12    0  +24.79  53.42     1     0     7.8    0
+NeonRoute Distance (6T)                    gh_800        100   12    0   +3.83  49.33     3     1    93.0    0
+NeonRoute Distance (6T)                    gh_800       1000   12    0   +0.39  48.92     5     2   951.4    0
+NeonRoute Distance (6T)                    gh_1000        10   12    0  +37.49  67.50     1     0     7.8    0
+NeonRoute Distance (6T)                    gh_1000       100   12    0   +5.36  61.25     4     2    93.0    0
+NeonRoute Distance (6T)                    gh_1000      1000   12    0   +1.31  60.83     5     3   956.9    0
+NeonRoute Fast-1T (1T)                     solomon_100    10   56    0   -0.17   8.30    18    15     7.8    0
+NeonRoute Fast-1T (1T)                     solomon_100   100   56    0   -2.78   8.12    19    18    92.1    0
+NeonRoute Fast-1T (1T)                     solomon_100  1000   56    0   -3.31   8.16    19    17   955.1    0
+NeonRoute Fast-1T (1T)                     gh_200         10   12    0   +3.71  13.00     5     1     7.9    0
+NeonRoute Fast-1T (1T)                     gh_200        100   12    0   -2.18  13.25     5     3    92.1    0
+NeonRoute Fast-1T (1T)                     gh_200       1000   12    0   -3.32  13.50     6     3   955.1    0
+NeonRoute Fast-1T (1T)                     gh_400         10   12    0   +7.93  25.75     4     2     7.8    0
+NeonRoute Fast-1T (1T)                     gh_400        100   12    0   +1.88  25.08     7     2    92.2    0
+NeonRoute Fast-1T (1T)                     gh_400       1000   12    0   -0.13  25.33     7     3   955.1    0
+NeonRoute Fast-1T (1T)                     gh_600         10   12    0  +16.55  38.50     2     0     7.8    0
+NeonRoute Fast-1T (1T)                     gh_600        100   12    0   +3.46  37.17     4     2    92.2    0
+NeonRoute Fast-1T (1T)                     gh_600       1000   12    0   +0.25  37.17     5     2   955.3    0
+NeonRoute Fast-1T (1T)                     gh_800         10   12    0  +22.95  51.75     1     0     7.9    0
+NeonRoute Fast-1T (1T)                     gh_800        100   12    0   +5.43  49.58     4     1    92.3    0
+NeonRoute Fast-1T (1T)                     gh_800       1000   12    0   +2.30  48.92     5     1   955.2    0
+NeonRoute Fast-1T (1T)                     gh_1000        10   12    0  +35.84  67.42     1     0     7.9    0
+NeonRoute Fast-1T (1T)                     gh_1000       100   12    0   +6.45  61.75     4     2    92.2    0
+NeonRoute Fast-1T (1T)                     gh_1000      1000   12    0   +2.79  60.92     3     2   955.3    0
+PyVRP 0.12.2 (1T, genetic search)          solomon_100    10   46   10   +2.76   9.02     4     4    15.5   46  {'no solution': 10}
+PyVRP 0.12.2 (1T, genetic search)          solomon_100   100   54    2   -1.17   8.81    17    13   106.6   54  {'no solution': 2}
+PyVRP 0.12.2 (1T, genetic search)          solomon_100  1000   56    0   -3.43   8.73    18    17  1009.9   56
+PyVRP 0.12.2 (1T, genetic search)          gh_200         10    8    4   +7.22  15.38     1     0    25.8    8  {'no solution': 4}
+PyVRP 0.12.2 (1T, genetic search)          gh_200        100    9    3   +2.54  14.78     1     0   111.0    9  {'no solution': 3}
+PyVRP 0.12.2 (1T, genetic search)          gh_200       1000   11    1   -1.88  13.73     4     2  1012.3   11  {'no solution': 1}
+PyVRP 0.12.2 (1T, genetic search)          gh_400         10    7    5  +20.61  27.43     0     0    45.0    7  {'no solution': 5}
+PyVRP 0.12.2 (1T, genetic search)          gh_400        100   10    2  +10.61  29.00     0     0   131.7   10  {'no solution': 2}
+PyVRP 0.12.2 (1T, genetic search)          gh_400       1000   10    2   +3.46  25.70     2     2  1029.5   10  {'no solution': 2}
+PyVRP 0.12.2 (1T, genetic search)          gh_600         10    9    3  +15.80  42.22     0     0   103.1    9  {'no solution': 3}
+PyVRP 0.12.2 (1T, genetic search)          gh_600        100    9    3  +14.06  40.44     0     0   166.3    9  {'no solution': 3}
+PyVRP 0.12.2 (1T, genetic search)          gh_600       1000    9    3   +9.62  38.33     0     0  1080.0    9  {'no solution': 3}
+PyVRP 0.12.2 (1T, genetic search)          gh_800         10    6    6  +26.46  51.50     0     0   168.4    6  {'no solution': 6}
+PyVRP 0.12.2 (1T, genetic search)          gh_800        100    8    4  +20.74  54.75     0     0   240.1    8  {'no solution': 4}
+PyVRP 0.12.2 (1T, genetic search)          gh_800       1000   10    2  +12.10  52.50     1     0  1107.6   10  {'no solution': 2}
+PyVRP 0.12.2 (1T, genetic search)          gh_1000        10    2   10  +39.55  47.00     0     0   180.8    2  {'no solution': 10}
+PyVRP 0.12.2 (1T, genetic search)          gh_1000       100    2   10  +38.40  45.50     0     0   282.3    2  {'no solution': 10}
+PyVRP 0.12.2 (1T, genetic search)          gh_1000      1000    9    3  +17.86  64.89     0     0  1200.7    9  {'no solution': 3}
+PyVRP 0.14.1 (1T, Dist, ceil)              solomon_100    10   56    0   +0.55   9.57    14    11    16.9   56
+PyVRP 0.14.1 (1T, Dist, ceil)              solomon_100   100   56    0   -1.88   8.96    17    15   107.3   56
+PyVRP 0.14.1 (1T, Dist, ceil)              solomon_100  1000   56    0   -3.19   8.75    17    17  1007.2   56
+PyVRP 0.14.1 (1T, Dist, ceil)              gh_200         10   12    0   +4.84  16.83     1     0    26.1   12
+PyVRP 0.14.1 (1T, Dist, ceil)              gh_200        100   12    0   -0.21  14.92     1     1   116.2   12
+PyVRP 0.14.1 (1T, Dist, ceil)              gh_200       1000   12    0   -2.45  14.50     3     3  1015.8   12
+PyVRP 0.14.1 (1T, Dist, ceil)              gh_400         10   12    0  +15.69  34.50     0     0    49.8   12
+PyVRP 0.14.1 (1T, Dist, ceil)              gh_400        100   12    0   +4.55  28.83     1     1   142.7   12
+PyVRP 0.14.1 (1T, Dist, ceil)              gh_400       1000   12    0   +1.19  27.00     2     2  1041.0   12
+PyVRP 0.14.1 (1T, Dist, ceil)              gh_600         10   12    0  +20.29  51.42     0     0    88.2   12
+PyVRP 0.14.1 (1T, Dist, ceil)              gh_600        100   12    0  +11.63  46.25     0     0   178.6   12
+PyVRP 0.14.1 (1T, Dist, ceil)              gh_600       1000   12    0   +3.24  40.17     1     0  1081.2   12
+PyVRP 0.14.1 (1T, Dist, ceil)              gh_800         10   12    0  +22.65  66.83     0     0   140.2   12
+PyVRP 0.14.1 (1T, Dist, ceil)              gh_800        100   12    0  +15.73  62.67     0     0   225.9   12
+PyVRP 0.14.1 (1T, Dist, ceil)              gh_800       1000   12    0   +5.87  54.25     1     0  1128.5   12
+PyVRP 0.14.1 (1T, Dist, ceil)              gh_1000        10   12    0  +23.01  80.00     0     0   206.8   12
+PyVRP 0.14.1 (1T, Dist, ceil)              gh_1000       100   12    0  +18.54  76.00     0     0   288.2   12
+PyVRP 0.14.1 (1T, Dist, ceil)              gh_1000      1000   12    0   +8.35  67.58     0     0  1195.3   12
+VROOM 1.15.2 (1T, x5)                      solomon_100    10   56    0  +20.27   8.23    20     1    50.6   56
+VROOM 1.15.2 (1T, x5)                      solomon_100   100   56    0  +17.40   8.27    20     2   273.8   52
+VROOM 1.15.2 (1T, x5)                      solomon_100  1000   56    0   +3.92   8.25    18    15  1087.0   42
+VROOM 1.15.2 (1T, x5)                      gh_200         10   12    0  +25.73  13.42     3     0   239.1   12
+VROOM 1.15.2 (1T, x5)                      gh_200        100   12    0  +25.73  13.42     3     0   248.5    8
+VROOM 1.15.2 (1T, x5)                      gh_200       1000   12    0  +15.74  13.50     3     1  1113.2   10
+VROOM 1.15.2 (1T, x5)                      gh_400         10   12    0  +31.29  25.67     2     0   852.5   12
+VROOM 1.15.2 (1T, x5)                      gh_400        100   12    0  +31.29  25.67     2     0   886.3   12
+VROOM 1.15.2 (1T, x5)                      gh_400       1000   12    0  +28.98  25.58     2     0  3352.7   12
+VROOM 1.15.2 (1T, x5)                      gh_600         10   12    0  +32.56  38.33     2     0  2141.1   12
+VROOM 1.15.2 (1T, x5)                      gh_600        100   12    0  +32.56  38.33     2     0  2074.1   12
+VROOM 1.15.2 (1T, x5)                      gh_600       1000   12    0  +32.05  38.33     2     0  5737.1   12
+VROOM 1.15.2 (1T, x5)                      gh_800         10   12    0  +30.74  50.92     2     0  3748.4   12
+VROOM 1.15.2 (1T, x5)                      gh_800        100   12    0  +30.74  50.92     2     0  3784.0   12
+VROOM 1.15.2 (1T, x5)                      gh_800       1000   12    0  +30.74  50.92     2     0  3829.7   12
+VROOM 1.15.2 (1T, x5)                      gh_1000        10   12    0  +28.93  63.50     2     0  5811.2   12
+VROOM 1.15.2 (1T, x5)                      gh_1000       100   12    0  +28.93  63.50     2     0  5841.8   12
+VROOM 1.15.2 (1T, x5)                      gh_1000      1000   12    0  +28.93  63.50     2     0  5928.7   12

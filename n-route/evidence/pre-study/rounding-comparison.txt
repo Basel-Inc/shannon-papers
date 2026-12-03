@@ -1,0 +1,27 @@
+rows 464; our verdict disagrees with the harness on 0
+
+solver                                     suite          ms   ok fail    gap%    veh <=BKS match   p99ms over
+Google OR-Tools 9.15 (1T, GLS, round)      solomon_100   100   56    0   +6.20   8.70    17     6   121.9   55
+Google OR-Tools 9.15 (1T, GLS, round)      solomon_100  1000   55    1   +2.71   8.53    17     8  1021.8   32  {'late': 1}
+Google OR-Tools 9.15 (1T, GLS, round)      gh_200        100   12    0  +33.16  14.00     2     0   106.3   12
+Google OR-Tools 9.15 (1T, GLS, round)      gh_200       1000   12    0   +5.16  13.50     2     0  1155.3   12
+Google OR-Tools 9.15 (1T, GLS, round)      gh_400        100    0   12  {'no solution': 12}
+Google OR-Tools 9.15 (1T, GLS, round)      gh_400       1000   11    1  +44.43  25.18     1     0  1037.1   11  {'late': 1}
+Google OR-Tools 9.15 (1T, GLS, round)      gh_600        100    0   12  {'no solution': 12}
+Google OR-Tools 9.15 (1T, GLS, round)      gh_600       1000   12    0  +51.58  39.17     1     0  1060.6   12
+Google OR-Tools 9.15 (1T, GLS, round)      gh_800        100    0   12  {'no solution': 12}
+Google OR-Tools 9.15 (1T, GLS, round)      gh_800       1000    0   12  {'no solution': 12}
+Google OR-Tools 9.15 (1T, GLS, round)      gh_1000       100    0   12  {'no solution': 12}
+Google OR-Tools 9.15 (1T, GLS, round)      gh_1000      1000    0   12  {'no solution': 12}
+PyVRP 0.14.1 (1T, Dist, round)             solomon_100   100   56    0   -1.95   8.88    17    15   106.5   56
+PyVRP 0.14.1 (1T, Dist, round)             solomon_100  1000   56    0   -3.19   8.79    17    17  1012.4   56
+PyVRP 0.14.1 (1T, Dist, round)             gh_200        100   12    0   +0.88  15.08     1     1   113.8   12
+PyVRP 0.14.1 (1T, Dist, round)             gh_200       1000   12    0   -2.42  14.58     3     3  1014.0   12
+PyVRP 0.14.1 (1T, Dist, round)             gh_400        100   11    1   +4.57  27.64     0     0   135.3   11  {'late': 1}
+PyVRP 0.14.1 (1T, Dist, round)             gh_400       1000   11    1   +0.60  25.36     2     2  1037.2   11  {'late': 1}
+PyVRP 0.14.1 (1T, Dist, round)             gh_600        100   12    0  +11.16  46.00     0     0   171.7   12
+PyVRP 0.14.1 (1T, Dist, round)             gh_600       1000   12    0   +3.57  40.50     1     0  1070.3   12
+PyVRP 0.14.1 (1T, Dist, round)             gh_800        100   12    0  +15.70  62.33     0     0   215.7   12
+PyVRP 0.14.1 (1T, Dist, round)             gh_800       1000   12    0   +5.33  53.83     2     0  1115.5   12
+PyVRP 0.14.1 (1T, Dist, round)             gh_1000       100   12    0  +18.16  75.92     0     0   260.4   12
+PyVRP 0.14.1 (1T, Dist, round)             gh_1000      1000   12    0   +6.86  66.50     0     0  1160.4   12
