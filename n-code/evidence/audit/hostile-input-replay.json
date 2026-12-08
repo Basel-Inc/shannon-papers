@@ -1,0 +1,33 @@
+{
+ "about": "Outcome of replaying the 1,659 saved failure-inducing streams through each build's decoders, by process exit status. Only decoded and rejected-with-an-error are acceptable outcomes.",
+ "builds": {
+  "v0.1.0": {
+   "replays": 1659,
+   "outcomes": {
+    "abort": 406,
+    "decoded": 597,
+    "panic": 254,
+    "rejected with an error": 396,
+    "segmentation fault": 6
+   }
+  },
+  "v0.1.0 under AddressSanitizer": {
+   "replays": 1659,
+   "outcomes": {
+    "abort": 399,
+    "decoded": 585,
+    "killed": 3,
+    "panic": 254,
+    "rejected with an error": 393,
+    "sanitizer report": 25
+   }
+  },
+  "hardened": {
+   "replays": 1659,
+   "outcomes": {
+    "decoded": 450,
+    "rejected with an error": 1209
+   }
+  }
+ }
+}

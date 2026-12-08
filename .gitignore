@@ -20,3 +20,8 @@ Thumbs.db
 /n-route/*
 !/n-route/BL-SH-001-preprint.pdf
 !/n-route/evidence/
+
+# BL-SH-002 publishes the preprint and its supporting evidence.
+/n-code/*
+!/n-code/BL-SH-002-preprint.pdf
+!/n-code/evidence/
